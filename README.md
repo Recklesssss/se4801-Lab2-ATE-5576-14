@@ -1,6 +1,6 @@
 # Product Service API (Lab 2)
 
-![CI](https://github.com/your-username/product-service/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Recklesssss/se4801-Lab2-ATE-5576-14/actions/workflows/ci.yml/badge.svg)
 
 This is a RESTful Product Catalogue API built with Spring Boot 3.x and Java 17, demonstrating the use of DTOs, Validation, Global Exception Handling (RFC 9457), and OpenAPI documentation.
 
